@@ -1,15 +1,15 @@
 {
  "generatedAt": "2026-12-22",
- "collectedAt": "2026-12-22T18:04:47+01:00",
+ "collectedAt": "2026-12-22T20:57:35+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
    "brand": "CyberK",
    "platform": "TIKTOK",
    "username": "cyberk.ai.en",
-   "followers": 2,
-   "followersDate": "2026-12-17",
-   "followersChange": 0,
+   "followers": 3,
+   "followersDate": "2026-12-18",
+   "followersChange": 1,
    "history": [
     {
      "date": "2026-12-18",
@@ -29,11 +29,11 @@
     },
     {
      "date": "2026-12-22",
-     "followers": 2
+     "followers": 3
     }
    ],
    "totals": {
-    "postsCount": 30,
+    "postsCount": 32,
     "views": 5317,
     "likes": 35,
     "comments": 0,
@@ -41,6 +41,16 @@
     "metricsCollectedAt": "2026-12-21T20:56:07Z"
    },
    "posts": [
+    {
+     "text": "Fnac Darty hacked: customer names and addresses copied\n\nOn Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a ",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722218552828251425",
+     "publishedAt": "2026-12-22T19:53:02Z"
+    },
+    {
+     "text": "Claude Opus 5.6 tops the AI rankings\n\nAnthropic released Opus 5.6 yesterday, at the same price as the old model: 65 on the Artificial Analysis index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), 73",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722206136308354337",
+     "publishedAt": "2026-12-22T19:04:48Z"
+    },
     {
      "text": "DeepSeek takes the whole OpenRouter podium\n\nOn OpenRouter, China's DeepSeek holds the top three spots for the week of December 14 to 20: its V4.1 Flash processed 110 trillion tokens in seven days, and",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722149671853985063",
@@ -333,9 +343,9 @@
    "brand": "CyberK",
    "platform": "TIKTOK",
    "username": "cyberk.ai.fr",
-   "followers": 4,
-   "followersDate": "2026-12-17",
-   "followersChange": 0,
+   "followers": 5,
+   "followersDate": "2026-12-18",
+   "followersChange": 1,
    "history": [
     {
      "date": "2026-12-18",
@@ -355,11 +365,11 @@
     },
     {
      "date": "2026-12-22",
-     "followers": 4
+     "followers": 5
     }
    ],
    "totals": {
-    "postsCount": 28,
+    "postsCount": 30,
     "views": 5005,
     "likes": 33,
     "comments": 3,
@@ -367,6 +377,16 @@
     "metricsCollectedAt": "2026-12-21T20:55:27Z"
    },
    "posts": [
+    {
+     "text": "Fnac Darty piraté : noms et adresses de clients copiés\n\nDarty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une ",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722213218797505831",
+     "publishedAt": "2026-12-22T19:32:10Z"
+    },
+    {
+     "text": "Claude Opus 5.6 prend la première place des classements IA\n\nAnthropic a sorti Opus 5.6 hier, au même prix que l'ancien modèle : 65 sur l'indice Artificial Analysis, devant Fable 5.2 (62) et GPT-6.3 As",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722204775034391841",
+     "publishedAt": "2026-12-22T18:59:34Z"
+    },
     {
      "text": "DeepSeek occupe tout le podium OpenRouter\n\nSur OpenRouter, le chinois DeepSeek prend les trois premières places de la semaine du 14 au 20 décembre : son V4.1 Flash a traité 110 000 milliards de tokens",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722126832518139169",
@@ -893,7 +913,7 @@
     }
    ],
    "totals": {
-    "postsCount": 30,
+    "postsCount": 32,
     "views": 1005,
     "likes": 18,
     "comments": 1,
@@ -902,6 +922,16 @@
     "metricsCollectedAt": "2026-12-22T07:27:42Z"
    },
    "posts": [
+    {
+     "text": "Fnac Darty hacked: customer names and addresses copied\n\nOn Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a ",
+     "url": "https://www.instagram.com/reel/DhQ2UAKq_mn/",
+     "publishedAt": "2026-12-22T19:54:41Z"
+    },
+    {
+     "text": "Claude Opus 5.6 tops the AI rankings\n\nAnthropic released Opus 5.6 yesterday, at the same price as the old model: 65 on the Artificial Analysis index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), 73",
+     "url": "https://www.instagram.com/reel/DhQwnCViNTD/",
+     "publishedAt": "2026-12-22T19:04:30Z"
+    },
     {
      "text": "DeepSeek takes the whole OpenRouter podium\n\nOn OpenRouter, China's DeepSeek holds the top three spots for the week of December 14 to 20: its V4.1 Flash processed 110 trillion tokens in seven days, and",
      "url": "https://www.instagram.com/reel/DhQXmlWBA7x/",
@@ -1274,7 +1304,7 @@
     }
    ],
    "totals": {
-    "postsCount": 30,
+    "postsCount": 32,
     "views": 765,
     "likes": 14,
     "comments": 0,
@@ -1283,6 +1313,16 @@
     "metricsCollectedAt": "2026-12-22T07:32:42Z"
    },
    "posts": [
+    {
+     "text": "Fnac Darty piraté : noms et adresses de clients copiés\n\nDarty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une ",
+     "url": "https://www.instagram.com/reel/DhQzyJHsOCA/",
+     "publishedAt": "2026-12-22T19:31:31Z"
+    },
+    {
+     "text": "Claude Opus 5.6 prend la première place des classements IA\n\nAnthropic a sorti Opus 5.6 hier, au même prix que l'ancien modèle : 65 sur l'indice Artificial Analysis, devant Fable 5.2 (62) et GPT-6.3 As",
+     "url": "https://www.instagram.com/reel/DhQwH17RnqN/",
+     "publishedAt": "2026-12-22T19:00:42Z"
+    },
     {
      "text": "DeepSeek occupe tout le podium OpenRouter\n\nSur OpenRouter, le chinois DeepSeek prend les trois premières places de la semaine du 14 au 20 décembre : son V4.1 Flash a traité 110 000 milliards de tokens",
      "url": "https://www.instagram.com/reel/DhQNfrpBsuu/",
@@ -1655,13 +1695,23 @@
     }
    ],
    "totals": {
-    "postsCount": 13,
+    "postsCount": 15,
     "views": 170,
     "likes": 9,
     "comments": 0,
     "metricsCollectedAt": "2026-12-22T15:38:42Z"
    },
    "posts": [
+    {
+     "text": "On Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a database: names, email addresses and postal addresses. N",
+     "url": "https://www.youtube.com/watch?v=SACMNp4bdjw",
+     "publishedAt": "2026-12-22T19:52:38Z"
+    },
+    {
+     "text": "Anthropic released Opus 5.6 yesterday, at the same price as the old model: 65 on the Artificial Analysis index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), 73% on Terminal-Bench, and business work",
+     "url": "https://www.youtube.com/watch?v=fahriE83oMY",
+     "publishedAt": "2026-12-22T19:03:49Z"
+    },
     {
      "text": "On Saturday, bpost confirmed a cybersecurity incident: Shipping Manager, the shipping tool Belgian webshops rely on, is down, along with the e-shop and Mobile Postcard. Parcels already in the network ",
      "url": "https://www.youtube.com/watch?v=x8Eb_w9_rRE",
@@ -1829,13 +1879,23 @@
     }
    ],
    "totals": {
-    "postsCount": 13,
+    "postsCount": 15,
     "views": 643,
     "likes": 14,
     "comments": 0,
     "metricsCollectedAt": "2026-12-22T15:37:42Z"
    },
    "posts": [
+    {
+     "text": "Darty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une partie d'une base de données : noms, prénoms, adresses e",
+     "url": "https://www.youtube.com/watch?v=Fzp_r1JnBL0",
+     "publishedAt": "2026-12-22T19:31:52Z"
+    },
+    {
+     "text": "Anthropic a sorti Opus 5.6 hier, au même prix que l'ancien modèle : 65 sur l'indice Artificial Analysis, devant Fable 5.2 (62) et GPT-6.3 Astra (61), 73 % sur Terminal-Bench, et les tâches métier qui ",
+     "url": "https://www.youtube.com/watch?v=LlnTZ1TkfP0",
+     "publishedAt": "2026-12-22T18:58:35Z"
+    },
     {
      "text": "E.Leclerc a prévenu ses clients samedi : vendredi 18 décembre, un accès non autorisé a été repéré dans la base des cartes de fidélité. Nom, date de naissance, adresse, téléphone, e-mail et numéro de c",
      "url": "https://www.youtube.com/watch?v=IzTIJ8aAMvk",
