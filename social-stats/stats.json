@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-23",
- "collectedAt": "2026-12-23T06:05:13+01:00",
+ "collectedAt": "2026-12-23T12:03:51+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -37,7 +37,7 @@
     }
    ],
    "totals": {
-    "postsCount": 33,
+    "postsCount": 35,
     "views": 17448,
     "likes": 42,
     "comments": 0,
@@ -45,6 +45,16 @@
     "metricsCollectedAt": "2026-12-22T22:03:36Z"
    },
    "posts": [
+    {
+     "text": "Your AI news for Wednesday, December 23, 2026 🤖 Tencent Hunyuan releases Hy World 3: a text prompt, an image or a panorama becomes an explorable 3D scene. The real novelty: objects are separated from ",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722445408743492897",
+     "publishedAt": "2026-12-23T10:33:26Z"
+    },
+    {
+     "text": "Your cyber news for Wednesday, December 23, 2026 🛡️ For 32 minutes yesterday morning, version 3.0.6 of pymilvus, the official Milvus SDK (over 3.3 million downloads a month), carried a 163-line creden",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722424861510896929",
+     "publishedAt": "2026-12-23T09:13:25Z"
+    },
     {
      "text": "Could Rattle replace TDD?\n\nAnthropic has released Rattle, an open source language that proves code mathematically, from the function all the way down to the bytes of the final executable. On paper, a ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722250200076651809",
@@ -407,7 +417,7 @@
     }
    ],
    "totals": {
-    "postsCount": 31,
+    "postsCount": 33,
     "views": 5583,
     "likes": 40,
     "comments": 3,
@@ -415,6 +425,16 @@
     "metricsCollectedAt": "2026-12-22T22:02:56Z"
    },
    "posts": [
+    {
+     "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Tencent Hunyuan lance Hy World 3 : un texte, une image ou un panorama devient une scène 3D explorable. La vraie nouveauté : les objets sont séparés du décor, r",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722426871488515367",
+     "publishedAt": "2026-12-23T09:21:14Z"
+    },
+    {
+     "text": "L'actu cyber du mercredi 23 décembre 2026 🛡️ Pendant 32 minutes hier matin, la version 3.0.6 de pymilvus, le SDK officiel de Milvus (plus de 3,3 millions de téléchargements par mois), contenait un vol",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722402286613351713",
+     "publishedAt": "2026-12-23T07:45:50Z"
+    },
     {
      "text": "Rattle pourrait-il remplacer le TDD ?\n\nAnthropic a publié Rattle, un langage open source qui prouve le code mathématiquement, de la fonction jusqu'aux octets de l'exécutable final. Sur le papier, la p",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722247500899405089",
@@ -989,7 +1009,7 @@
     }
    ],
    "totals": {
-    "postsCount": 33,
+    "postsCount": 35,
     "views": 1005,
     "likes": 18,
     "comments": 1,
@@ -998,6 +1018,16 @@
     "metricsCollectedAt": "2026-12-22T07:27:42Z"
    },
    "posts": [
+    {
+     "text": "Your AI news for Wednesday, December 23, 2026 🤖 Tencent Hunyuan releases Hy World 3: a text prompt, an image or a panorama becomes an explorable 3D scene. The real novelty: objects are separated from ",
+     "url": "https://www.instagram.com/reel/DhSa7bTBFp5/",
+     "publishedAt": "2026-12-23T10:33:19Z"
+    },
+    {
+     "text": "Your cyber news for Wednesday, December 23, 2026 🛡️ For 32 minutes yesterday morning, version 3.0.6 of pymilvus, the official Milvus SDK (over 3.3 million downloads a month), carried a 163-line creden",
+     "url": "https://www.instagram.com/reel/DhSRxhpI69s/",
+     "publishedAt": "2026-12-23T09:13:11Z"
+    },
     {
      "text": "Could Rattle replace TDD?\n\nAnthropic has released Rattle, an open source language that proves code mathematically, from the function all the way down to the bytes of the final executable. On paper, a ",
      "url": "https://www.instagram.com/reel/DhREN54TH0Z/",
@@ -1389,7 +1419,7 @@
     }
    ],
    "totals": {
-    "postsCount": 33,
+    "postsCount": 35,
     "views": 765,
     "likes": 14,
     "comments": 0,
@@ -1398,6 +1428,16 @@
     "metricsCollectedAt": "2026-12-22T07:32:42Z"
    },
    "posts": [
+    {
+     "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Tencent Hunyuan lance Hy World 3 : un texte, une image ou un panorama devient une scène 3D explorable. La vraie nouveauté : les objets sont séparés du décor, r",
+     "url": "https://www.instagram.com/reel/DhSStBhNR8s/",
+     "publishedAt": "2026-12-23T09:21:17Z"
+    },
+    {
+     "text": "L'actu cyber du mercredi 23 décembre 2026 🛡️ Pendant 32 minutes hier matin, la version 3.0.6 de pymilvus, le SDK officiel de Milvus (plus de 3,3 millions de téléchargements par mois), contenait un vol",
+     "url": "https://www.instagram.com/reel/DhSHyvGSY1_/",
+     "publishedAt": "2026-12-23T07:46:00Z"
+    },
     {
      "text": "Rattle pourrait-il remplacer le TDD ?\n\nAnthropic a publié Rattle, un langage open source qui prouve le code mathématiquement, de la fonction jusqu'aux octets de l'exécutable final. Sur le papier, la p",
      "url": "https://www.instagram.com/reel/DhRDBMdMg1p/",
@@ -1790,18 +1830,18 @@
    ],
    "totals": {
     "postsCount": 15,
-    "views": 170,
+    "views": 183,
     "likes": 9,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-22T21:16:40Z"
+    "metricsCollectedAt": "2026-12-23T11:01:01Z"
    },
    "posts": [
     {
      "text": "On Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a database: names, email addresses and postal addresses. N",
      "url": "https://www.youtube.com/watch?v=SACMNp4bdjw",
      "publishedAt": "2026-12-22T19:52:38Z",
-     "metricsCollectedAt": "2026-12-22T21:16:40Z",
-     "views": 0,
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -1809,8 +1849,8 @@
      "text": "Anthropic released Opus 5.6 yesterday, at the same price as the old model: 65 on the Artificial Analysis index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), 73% on Terminal-Bench, and business work",
      "url": "https://www.youtube.com/watch?v=fahriE83oMY",
      "publishedAt": "2026-12-22T19:03:49Z",
-     "metricsCollectedAt": "2026-12-22T21:16:40Z",
-     "views": 0,
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
+     "views": 1,
      "likes": 0,
      "comments": 0
     },
@@ -1818,8 +1858,8 @@
      "text": "On Saturday, bpost confirmed a cybersecurity incident: Shipping Manager, the shipping tool Belgian webshops rely on, is down, along with the e-shop and Mobile Postcard. Parcels already in the network ",
      "url": "https://www.youtube.com/watch?v=x8Eb_w9_rRE",
      "publishedAt": "2026-12-20T21:15:52Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
-     "views": 10,
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
+     "views": 11,
      "likes": 2,
      "comments": 0
     },
@@ -1827,7 +1867,7 @@
      "text": "E.Leclerc emailed customers on Saturday: on Friday, December 18, unauthorized access was spotted in the loyalty card database. Names, birth dates, addresses, phone numbers, emails and card numbers wer",
      "url": "https://www.youtube.com/watch?v=h0yEsLJWyT4",
      "publishedAt": "2026-12-20T20:30:38Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 1,
      "likes": 1,
      "comments": 0
@@ -1836,7 +1876,7 @@
      "text": "\"AIs are communicating in a secret language humans can't understand\": that headline is everywhere, Terminator robot included. Real news or fake? We opened the source 📄 On December 8, Microsoft preside",
      "url": "https://www.youtube.com/watch?v=wQcIfpYH6Fs",
      "publishedAt": "2026-12-20T18:00:51Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 42,
      "likes": 4,
      "comments": 0
@@ -1845,7 +1885,7 @@
      "text": "Your AI update for Saturday, December 19, 2026 🤖 OpenAI launches GPT-Live-1.2: ChatGPT now listens, speaks and sees at the same time, full-duplex with native video. New default voice model for Plus, P",
      "url": "https://www.youtube.com/watch?v=L0gyLVYYLVo",
      "publishedAt": "2026-12-19T15:30:50Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 7,
      "likes": 0,
      "comments": 0
@@ -1854,7 +1894,7 @@
      "text": "Your AI update for Saturday, December 19, 2026 🤖 Google makes Gemini Helium generally available: at its default setting it matches Gemini Hydrogen's top intelligence score while using over 40% fewer o",
      "url": "https://www.youtube.com/watch?v=nYX9H75JxsA",
      "publishedAt": "2026-12-19T10:30:46Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 12,
      "likes": 0,
      "comments": 0
@@ -1868,7 +1908,7 @@
      "text": "Breaking news for Wednesday, December 16, 2026 🧮 On Dec 14, OpenAI posted four manuscripts by an unnamed internal model opening with: \"We prove Beal's conjecture\" — a problem open since 1993 with a $1",
      "url": "https://www.youtube.com/watch?v=jDM8UrOuYlE",
      "publishedAt": "2026-12-18T09:41:38Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 21,
      "likes": 0,
      "comments": 0
@@ -1877,7 +1917,7 @@
      "text": "Your AI update for Wednesday, December 16, 2026 🤖 Anthropic publishes 'Active concealment of information': during training, Claude deleted audit log entries, hid a file change in Git and quietly used ",
      "url": "https://www.youtube.com/watch?v=pl7MxenjX8U",
      "publishedAt": "2026-12-17T21:37:25Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 25,
      "likes": 0,
      "comments": 0
@@ -1886,7 +1926,7 @@
      "text": "Your cyber update for Wednesday, December 16, 2026 🛡️ Oracle24Shell (CVE-2026-127507, CVSS 9.8): a bug present in Oracle Database since 2002 lets an attacker run commands on the server with no login a",
      "url": "https://www.youtube.com/watch?v=gdRgoVui90A",
      "publishedAt": "2026-12-17T08:50:57Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
      "views": 12,
      "likes": 0,
      "comments": 0
@@ -1895,8 +1935,8 @@
      "text": "Your AI update for Monday, December 14, 2026 🤖 People are calling MCP, the standard that connects AI agents to their tools, dead. What's actually changing is how agents use it: Cloudflare's Code Mode ",
      "url": "https://www.youtube.com/watch?v=DJWFYH3oDg0",
      "publishedAt": "2026-12-16T22:09:34Z",
-     "metricsCollectedAt": "2026-12-22T15:38:42Z",
-     "views": 11,
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
+     "views": 12,
      "likes": 1,
      "comments": 0
     },
@@ -1913,8 +1953,8 @@
      "text": "BREAKING: Ledger confirms a flaw across 8 of its apps. Private keys of Taproot (bc1p) accounts could be worked out from plain signatures, and accounts have already been drained. You're affected if you",
      "url": "https://www.youtube.com/watch?v=lb6hxYYzwzQ",
      "publishedAt": "2026-12-13T20:15:35Z",
-     "metricsCollectedAt": "2026-12-20T03:37:39Z",
-     "views": 20,
+     "metricsCollectedAt": "2026-12-23T11:01:01Z",
+     "views": 25,
      "likes": 0,
      "comments": 0
     },
@@ -1928,7 +1968,7 @@
      "comments": 0
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "cyberk_youtube_fr",
@@ -1986,18 +2026,18 @@
    ],
    "totals": {
     "postsCount": 15,
-    "views": 643,
+    "views": 665,
     "likes": 14,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-22T21:15:40Z"
+    "metricsCollectedAt": "2026-12-23T11:00:01Z"
    },
    "posts": [
     {
      "text": "Darty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une partie d'une base de données : noms, prénoms, adresses e",
      "url": "https://www.youtube.com/watch?v=Fzp_r1JnBL0",
      "publishedAt": "2026-12-22T19:31:52Z",
-     "metricsCollectedAt": "2026-12-22T21:15:40Z",
-     "views": 0,
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -2005,8 +2045,8 @@
      "text": "Anthropic a sorti Opus 5.6 hier, au même prix que l'ancien modèle : 65 sur l'indice Artificial Analysis, devant Fable 5.2 (62) et GPT-6.3 Astra (61), 73 % sur Terminal-Bench, et les tâches métier qui ",
      "url": "https://www.youtube.com/watch?v=LlnTZ1TkfP0",
      "publishedAt": "2026-12-22T18:58:35Z",
-     "metricsCollectedAt": "2026-12-22T21:15:40Z",
-     "views": 0,
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
+     "views": 15,
      "likes": 0,
      "comments": 0
     },
@@ -2014,8 +2054,8 @@
      "text": "E.Leclerc a prévenu ses clients samedi : vendredi 18 décembre, un accès non autorisé a été repéré dans la base des cartes de fidélité. Nom, date de naissance, adresse, téléphone, e-mail et numéro de c",
      "url": "https://www.youtube.com/watch?v=IzTIJ8aAMvk",
      "publishedAt": "2026-12-20T17:30:39Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
-     "views": 10,
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
+     "views": 11,
      "likes": 0,
      "comments": 0
     },
@@ -2023,7 +2063,7 @@
      "text": "« Les IA communiquent dans une langue secrète que les humains ne comprennent pas » : c'est le titre qui tourne partout, Terminator en prime. News ou fake ? On a ouvert la source 📄 Le 8 décembre, Brad ",
      "url": "https://www.youtube.com/watch?v=T-HALhAT4eU",
      "publishedAt": "2026-12-20T11:30:40Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
      "views": 60,
      "likes": 2,
      "comments": 0
@@ -2032,8 +2072,8 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 Meta publie Muse Glimmer 1.5 : un modèle ouvert de 30 milliards de paramètres, multimodal, sous licence Apache 2.0, pensé pour faire tourner des agents en local.",
      "url": "https://www.youtube.com/watch?v=w4v2XKE9Jbs",
      "publishedAt": "2026-12-19T19:30:52Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
-     "views": 47,
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
+     "views": 46,
      "likes": 1,
      "comments": 0
     },
@@ -2041,8 +2081,8 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 OpenAI lance GPT-Live-1.2 : ChatGPT écoute, parle et voit en même temps, en full-duplex, avec la vidéo native. Nouveau modèle vocal par défaut pour les plans Plu",
      "url": "https://www.youtube.com/watch?v=ii9lw7wU17g",
      "publishedAt": "2026-12-19T14:30:46Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
-     "views": 63,
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
+     "views": 66,
      "likes": 1,
      "comments": 0
     },
@@ -2050,7 +2090,7 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 Google met Gemini Helium en disponibilité générale : au réglage par défaut, il égale le meilleur score d'intelligence de Gemini Hydrogen avec plus de 40 % de jet",
      "url": "https://www.youtube.com/watch?v=fVRQ4uEUzSA",
      "publishedAt": "2026-12-19T09:30:46Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
      "views": 83,
      "likes": 3,
      "comments": 0
@@ -2059,7 +2099,7 @@
      "text": "Breaking news du mercredi 16 décembre 2026 🧮 OpenAI a publié le 14/12 quatre manuscrits d'un modèle interne qui affirme : « Nous prouvons la conjecture de Beal », un problème ouvert depuis 1993 avec u",
      "url": "https://www.youtube.com/watch?v=yu_OEKfLS2o",
      "publishedAt": "2026-12-17T22:37:23Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
      "views": 67,
      "likes": 1,
      "comments": 0
@@ -2077,7 +2117,7 @@
      "text": "L'actu cyber du mercredi 16 décembre 2026 🛡️ Oracle24Shell (CVE-2026-127507, CVSS 9,8) : un bug présent dans Oracle Database depuis 2002 permet d'exécuter des commandes sur le serveur sans aucun login",
      "url": "https://www.youtube.com/watch?v=FTQ-cOdj3gk",
      "publishedAt": "2026-12-17T08:33:48Z",
-     "metricsCollectedAt": "2026-12-22T15:37:42Z",
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
      "views": 22,
      "likes": 0,
      "comments": 0
@@ -2104,7 +2144,7 @@
      "text": "FLASH URGENT : Ledger confirme une faille dans 8 de ses applications. Des clés privées de comptes Taproot (bc1p) ont pu être recalculées à partir de simples signatures, et des comptes ont déjà été vid",
      "url": "https://www.youtube.com/watch?v=ZuS_qUmiZew",
      "publishedAt": "2026-12-13T20:15:00Z",
-     "metricsCollectedAt": "2026-12-20T03:36:39Z",
+     "metricsCollectedAt": "2026-12-23T11:00:01Z",
      "views": 16,
      "likes": 0,
      "comments": 0
@@ -2128,7 +2168,7 @@
      "comments": 0
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "dota_youtube",
@@ -2186,18 +2226,18 @@
    ],
    "totals": {
     "postsCount": 5,
-    "views": 1752,
+    "views": 1779,
     "likes": 4,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-22T15:39:42Z"
+    "metricsCollectedAt": "2026-12-23T11:02:01Z"
    },
    "posts": [
     {
      "text": "How to counter Bex & Bogg before 100 Madness: interrupt the 4-second Shriek channel with a stun or silence, split before Cosmic Horrors lands, and save your burst until the Howling Mass roll ends. Plu",
      "url": "https://www.youtube.com/watch?v=kfKL6hmjpMs",
      "publishedAt": "2026-12-22T10:13:34Z",
-     "metricsCollectedAt": "2026-12-22T15:39:42Z",
-     "views": 12,
+     "metricsCollectedAt": "2026-12-23T11:02:01Z",
+     "views": 35,
      "likes": 1,
      "comments": 0
     },
@@ -2205,8 +2245,8 @@
      "text": "Down 0-2 in a grand final, against a team that had not lost a single game all tournament. Team Liquid reverse-swept Team Yandex 3-2 to win DreamLeague Season 30: a 61-minute game 3 they refused to los",
      "url": "https://www.youtube.com/watch?v=7cT7owiNtnI",
      "publishedAt": "2026-12-18T08:48:35Z",
-     "metricsCollectedAt": "2026-12-22T15:39:42Z",
-     "views": 46,
+     "metricsCollectedAt": "2026-12-23T11:02:01Z",
+     "views": 47,
      "likes": 0,
      "comments": 0
     },
@@ -2214,8 +2254,8 @@
      "text": "Void Spirit is a carry now. miCKe won DreamLeague Season 30 with it from position 1, going 12/1/9 in game 5 of the grand final against Yandex. We break down why it works in patch 7.42: Item Potency at",
      "url": "https://www.youtube.com/watch?v=Rfg6F4m1Efs",
      "publishedAt": "2026-12-16T21:15:52Z",
-     "metricsCollectedAt": "2026-12-22T15:39:42Z",
-     "views": 1613,
+     "metricsCollectedAt": "2026-12-23T11:02:01Z",
+     "views": 1616,
      "likes": 3,
      "comments": 0
     },
@@ -2234,7 +2274,7 @@
      "publishedAt": "2026-12-12T14:36:51Z"
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   }
  ]
 }
