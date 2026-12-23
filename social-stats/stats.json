@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-23",
- "collectedAt": "2026-12-23T00:04:20+01:00",
+ "collectedAt": "2026-12-23T06:05:13+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -940,7 +940,7 @@
    "platform": "INSTAGRAM",
    "username": "cyberk.ai.en",
    "followers": 10,
-   "followersDate": "2026-12-20",
+   "followersDate": "2026-12-23",
    "followersChange": 0,
    "history": [
     {
@@ -1332,16 +1332,16 @@
      "saves": 0
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "cyberk_instagram_fr",
    "brand": "CyberK",
    "platform": "INSTAGRAM",
    "username": "cyberk.ai.fr",
-   "followers": 5,
-   "followersDate": "2026-12-20",
-   "followersChange": 0,
+   "followers": 7,
+   "followersDate": "2026-12-23",
+   "followersChange": 2,
    "history": [
     {
      "date": "2026-12-13",
@@ -1385,7 +1385,7 @@
     },
     {
      "date": "2026-12-23",
-     "followers": 5
+     "followers": 7
     }
    ],
    "totals": {
@@ -1732,7 +1732,7 @@
      "saves": 0
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "cyberk_youtube_en",
