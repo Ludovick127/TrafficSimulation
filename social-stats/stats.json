@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23",
- "collectedAt": "2026-12-23T20:57:01+01:00",
+ "generatedAt": "2026-12-24",
+ "collectedAt": "2026-12-24T00:03:46+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -34,37 +34,56 @@
     {
      "date": "2026-12-23",
      "followers": 3
+    },
+    {
+     "date": "2026-12-24",
+     "followers": 3
     }
    ],
    "totals": {
     "postsCount": 36,
-    "views": 17448,
-    "likes": 42,
+    "views": 17752,
+    "likes": 46,
     "comments": 0,
     "shares": 5,
-    "metricsCollectedAt": "2026-12-22T22:03:36Z"
+    "metricsCollectedAt": "2026-12-23T22:06:56Z"
    },
    "posts": [
     {
      "text": "Your AI news for Wednesday, December 23, 2026 🤖 On X, Elon Musk replies to criticism of Grok 4.7: the 1.8 trillion parameter looped model finishes training this week, and a 3.6 trillion model starts t",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722466371451342113",
-     "publishedAt": "2026-12-23T11:54:34Z"
+     "publishedAt": "2026-12-23T11:54:34Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 8,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
     },
     {
      "text": "Your AI news for Wednesday, December 23, 2026 🤖 Tencent Hunyuan releases Hy World 3: a text prompt, an image or a panorama becomes an explorable 3D scene. The real novelty: objects are separated from ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722445408743492897",
-     "publishedAt": "2026-12-23T10:33:26Z"
+     "publishedAt": "2026-12-23T10:33:26Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
     },
     {
      "text": "Your cyber news for Wednesday, December 23, 2026 🛡️ For 32 minutes yesterday morning, version 3.0.6 of pymilvus, the official Milvus SDK (over 3.3 million downloads a month), carried a 163-line creden",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722424861510896929",
-     "publishedAt": "2026-12-23T09:13:25Z"
+     "publishedAt": "2026-12-23T09:13:25Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
     },
     {
      "text": "Could Rattle replace TDD?\n\nAnthropic has released Rattle, an open source language that proves code mathematically, from the function all the way down to the bytes of the final executable. On paper, a ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722250200076651809",
      "publishedAt": "2026-12-22T21:55:44Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -74,7 +93,7 @@
      "text": "Fnac Darty hacked: customer names and addresses copied\n\nOn Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722218552828251425",
      "publishedAt": "2026-12-22T19:53:02Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -84,9 +103,9 @@
      "text": "Claude Opus 5.6 tops the AI rankings\n\nAnthropic released Opus 5.6 yesterday, at the same price as the old model: 65 on the Artificial Analysis index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), 73",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722206136308354337",
      "publishedAt": "2026-12-22T19:04:48Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 84,
-     "likes": 1,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 232,
+     "likes": 2,
      "comments": 0,
      "shares": 0
     },
@@ -94,9 +113,9 @@
      "text": "DeepSeek takes the whole OpenRouter podium\n\nOn OpenRouter, China's DeepSeek holds the top three spots for the week of December 14 to 20: its V4.1 Flash processed 110 trillion tokens in seven days, and",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722149671853985063",
      "publishedAt": "2026-12-22T15:25:39Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 164,
-     "likes": 0,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 247,
+     "likes": 1,
      "comments": 0,
      "shares": 0
     },
@@ -104,8 +123,8 @@
      "text": "AI agents in teams: Anthropic's wake-up call\n\nAnthropic analyzed nearly 50,000 Claude Code sessions with subagents. In teams, the agents drain the shared resources, pile up rules and copy each other. ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7722125626659966247",
      "publishedAt": "2026-12-22T13:52:32Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 171,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 215,
      "likes": 1,
      "comments": 0,
      "shares": 0
@@ -114,7 +133,7 @@
      "text": "Google's AI agents just proved maths theorems that had stayed open for decades: an exact case awaited since 1971, a factoring bound improved for the first time since 1992. Every proof was verified by ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721804091399163169",
      "publishedAt": "2026-12-21T17:04:49Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 34,
      "likes": 0,
      "comments": 0,
@@ -124,7 +143,7 @@
      "text": "HSBC has decided: no third-party AI agent will access its 41 million customers' accounts. No payments, no unrestricted transfers, no security settings, even with your permission. David Rice, the bank'",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721741614321896743",
      "publishedAt": "2026-12-21T13:02:10Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 0,
      "likes": 1,
      "comments": 0,
@@ -134,8 +153,8 @@
      "text": "Broly vs Broly, Goku vs Saitama, Hyoga vs Camus: anime fights that exist in no official episode are flooding the feeds, fully generated by AI. Over 20 million views in just a few days, powered by the ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721671214552354081",
      "publishedAt": "2026-12-21T08:29:19Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 11935,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 11938,
      "likes": 7,
      "comments": 0,
      "shares": 1
@@ -144,7 +163,7 @@
      "text": "OpenAI measured how its researchers oversee Codex, its research agent. On the decisions rated most important, they find the right choice 51 times out of 100 among attempted answers, against 33 by chan",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721521058196540711",
      "publishedAt": "2026-12-20T22:47:00Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 240,
      "likes": 1,
      "comments": 0,
@@ -154,8 +173,8 @@
      "text": "On December 16, a third party got into Konami Style, Konami's online store in Japan. Up to about 2.24 million customer records dating back to 2003 may have leaked, plus some already-sold game codes. N",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721510261831503143",
      "publishedAt": "2026-12-20T22:05:01Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 232,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 234,
      "likes": 0,
      "comments": 0,
      "shares": 0
@@ -164,8 +183,8 @@
      "text": "On Saturday, bpost confirmed a cybersecurity incident: Shipping Manager, the shipping tool Belgian webshops rely on, is down, along with the e-shop and Mobile Postcard. Parcels already in the network ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721497866153266471",
      "publishedAt": "2026-12-20T21:16:51Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 191,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 193,
      "likes": 0,
      "comments": 0,
      "shares": 0
@@ -174,7 +193,7 @@
      "text": "E.Leclerc emailed customers on Saturday: on Friday, December 18, unauthorized access was spotted in the loyalty card database. Names, birth dates, addresses, phone numbers, emails and card numbers wer",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721486329757879585",
      "publishedAt": "2026-12-20T20:32:04Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 241,
      "likes": 1,
      "comments": 0,
@@ -184,7 +203,7 @@
      "text": "\"AIs are communicating in a secret language humans can't understand\": that headline is everywhere, Terminator robot included. Real news or fake? We opened the source 📄 On December 8, Microsoft preside",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721448227731410209",
      "publishedAt": "2026-12-20T18:04:41Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 103,
      "likes": 1,
      "comments": 0,
@@ -194,8 +213,8 @@
      "text": "Your AI update for Saturday, December 19, 2026 🤖 Meta releases Muse Glimmer 1.5: an open 30-billion-parameter multimodal model under the Apache 2.0 license, built to run agents locally. About 22 GB in",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721111309739248929",
      "publishedAt": "2026-12-19T20:16:15Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 172,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 173,
      "likes": 2,
      "comments": 0,
      "shares": 0
@@ -204,7 +223,7 @@
      "text": "Vibe Coding Is Not Software Engineering: Tests & CI/CD, Explained\n\nYou can generate a whole app in one evening just by describing it to an AI. That's vibe coding, and it is not software engineering. E",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721077550956416295",
      "publishedAt": "2026-12-19T18:06:01Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 174,
      "likes": 1,
      "comments": 0,
@@ -214,9 +233,9 @@
      "text": "Your AI update for Saturday, December 19, 2026 🤖 OpenAI launches GPT-Live-1.2: ChatGPT now listens, speaks and sees at the same time, full-duplex with native video. New default voice model for Plus, P",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7721038095377763617",
      "publishedAt": "2026-12-19T15:32:22Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 129,
-     "likes": 1,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 134,
+     "likes": 2,
      "comments": 0,
      "shares": 0
     },
@@ -224,8 +243,8 @@
      "text": "Your AI update for Saturday, December 19, 2026 🤖 Google makes Gemini Helium generally available: at its default setting it matches Gemini Hydrogen's top intelligence score while using over 40% fewer o",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7720960560690433313",
      "publishedAt": "2026-12-19T10:31:42Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 397,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 398,
      "likes": 1,
      "comments": 0,
      "shares": 1
@@ -234,8 +253,8 @@
      "text": "Your AI update for Friday, December 18, 2026 🎙️ Meta is opening Muse Realtime Voice to developers, the speech-to-speech model that already powers its Muse assistant. The clever part: asynchronous dele",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7720740221528100129",
      "publishedAt": "2026-12-18T20:16:55Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 281,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 283,
      "likes": 0,
      "comments": 0,
      "shares": 0
@@ -244,8 +263,8 @@
      "text": "\"I've completely solved JEPA.\" A first-year PhD student posts that on X: over 11 million views, and Yann LeCun, the father of JEPA, replies \"We'll see the results.\" Since then: no paper, no code, no b",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7720705948557364513",
      "publishedAt": "2026-12-18T18:03:54Z",
-     "metricsCollectedAt": "2026-12-22T22:03:36Z",
-     "views": 250,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 251,
      "likes": 2,
      "comments": 0,
      "shares": 0
@@ -314,8 +333,8 @@
      "text": "Your AI update for Monday, December 14, 2026 🤖 People are calling MCP, the standard that connects AI agents to their tools, dead. What's actually changing is how agents use it: Cloudflare's Code Mode ",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7720027319368305959",
      "publishedAt": "2026-12-16T22:10:01Z",
-     "metricsCollectedAt": "2026-12-21T20:56:07Z",
-     "views": 90,
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
+     "views": 92,
      "likes": 2,
      "comments": 0,
      "shares": 1
@@ -378,14 +397,14 @@
      "text": "Your cyber update for Saturday, December 12, 2026 🛡️ A critical Microsoft IIS flaw patched on Tuesday was exploited the very next day: 3,300+ servers compromised according to Huntress, plus a second e",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7718482667431365927",
      "publishedAt": "2026-12-12T18:16:17Z",
-     "metricsCollectedAt": "2026-12-19T22:14:22Z",
+     "metricsCollectedAt": "2026-12-23T22:06:56Z",
      "views": 115,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "cyberk_tiktok_fr",
@@ -419,38 +438,57 @@
     {
      "date": "2026-12-23",
      "followers": 5
+    },
+    {
+     "date": "2026-12-24",
+     "followers": 5
     }
    ],
    "totals": {
     "postsCount": 34,
-    "views": 5583,
-    "likes": 40,
+    "views": 6537,
+    "likes": 46,
     "comments": 3,
-    "shares": 7,
-    "metricsCollectedAt": "2026-12-22T22:02:56Z"
+    "shares": 8,
+    "metricsCollectedAt": "2026-12-23T22:06:12Z"
    },
    "posts": [
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Sur X, Elon Musk répond aux critiques sur Grok 4.7 : le modèle « bouclé » de 1 800 milliards de paramètres finit son entraînement cette semaine, et un modèle d",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722466130773789985",
-     "publishedAt": "2026-12-23T11:53:35Z"
+     "publishedAt": "2026-12-23T11:53:35Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
     },
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Tencent Hunyuan lance Hy World 3 : un texte, une image ou un panorama devient une scène 3D explorable. La vraie nouveauté : les objets sont séparés du décor, r",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722426871488515367",
-     "publishedAt": "2026-12-23T09:21:14Z"
+     "publishedAt": "2026-12-23T09:21:14Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 88,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
     },
     {
      "text": "L'actu cyber du mercredi 23 décembre 2026 🛡️ Pendant 32 minutes hier matin, la version 3.0.6 de pymilvus, le SDK officiel de Milvus (plus de 3,3 millions de téléchargements par mois), contenait un vol",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722402286613351713",
-     "publishedAt": "2026-12-23T07:45:50Z"
+     "publishedAt": "2026-12-23T07:45:50Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 178,
+     "likes": 3,
+     "comments": 0,
+     "shares": 1
     },
     {
      "text": "Rattle pourrait-il remplacer le TDD ?\n\nAnthropic a publié Rattle, un langage open source qui prouve le code mathématiquement, de la fonction jusqu'aux octets de l'exécutable final. Sur le papier, la p",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722247500899405089",
      "publishedAt": "2026-12-22T21:45:33Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 6,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 237,
      "likes": 0,
      "comments": 0,
      "shares": 0
@@ -459,8 +497,8 @@
      "text": "Fnac Darty piraté : noms et adresses de clients copiés\n\nDarty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une ",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722213218797505831",
      "publishedAt": "2026-12-22T19:32:10Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 82,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 259,
      "likes": 2,
      "comments": 0,
      "shares": 0
@@ -469,9 +507,9 @@
      "text": "Claude Opus 5.6 prend la première place des classements IA\n\nAnthropic a sorti Opus 5.6 hier, au même prix que l'ancien modèle : 65 sur l'indice Artificial Analysis, devant Fable 5.2 (62) et GPT-6.3 As",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722204775034391841",
      "publishedAt": "2026-12-22T18:59:34Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 68,
-     "likes": 1,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 232,
+     "likes": 3,
      "comments": 0,
      "shares": 1
     },
@@ -479,8 +517,8 @@
      "text": "DeepSeek occupe tout le podium OpenRouter\n\nSur OpenRouter, le chinois DeepSeek prend les trois premières places de la semaine du 14 au 20 décembre : son V4.1 Flash a traité 110 000 milliards de tokens",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722126832518139169",
      "publishedAt": "2026-12-22T13:57:18Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 123,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 229,
      "likes": 2,
      "comments": 0,
      "shares": 1
@@ -489,7 +527,7 @@
      "text": "Les agents IA en équipe : le constat d'Anthropic\n\nAnthropic a passé au crible près de 50 000 sessions Claude Code avec sous-agents. En équipe, les agents vident les ressources partagées, empilent les ",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721888015022312743",
      "publishedAt": "2026-12-21T22:30:12Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 189,
      "likes": 1,
      "comments": 0,
@@ -499,7 +537,7 @@
      "text": "Des agents IA de Google viennent de prouver des théorèmes de maths ouverts depuis des décennies : un cas exact attendu depuis 1971, une borne de factorisation améliorée pour la première fois depuis 19",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721788562873617703",
      "publishedAt": "2026-12-21T16:04:31Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 0,
      "likes": 0,
      "comments": 0,
@@ -509,7 +547,7 @@
      "text": "HSBC a tranché : aucun agent IA tiers n'accédera aux comptes de ses 41 millions de clients. Ni paiement, ni virement libre, ni réglage de sécurité, même avec ton accord. David Rice, directeur IA de la",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721726858093530401",
      "publishedAt": "2026-12-21T12:05:05Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 210,
      "likes": 1,
      "comments": 0,
@@ -519,7 +557,7 @@
      "text": "Broly contre Broly, Goku contre Saitama, Hyoga contre Camus : des combats d'anime qui n'existent dans aucun épisode officiel inondent les réseaux, entièrement générés par IA. Plus de 20 millions de vu",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721659440633482535",
      "publishedAt": "2026-12-21T07:43:42Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 245,
      "likes": 2,
      "comments": 0,
@@ -529,7 +567,7 @@
      "text": "OpenAI a mesuré comment ses chercheurs supervisent Codex, son agent de recherche. Sur les décisions jugées les plus importantes, ils retrouvent le bon choix 51 fois sur 100 parmi les réponses tentées,",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721474693752016167",
      "publishedAt": "2026-12-20T19:47:05Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 199,
      "likes": 0,
      "comments": 0,
@@ -539,7 +577,7 @@
      "text": "Le 16 décembre, un tiers a accédé à Konami Style, la boutique en ligne japonaise de Konami. Jusqu'à environ 2,24 millions de fiches clients enregistrées depuis 2003 pourraient avoir fuité, plus des co",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721463087856962849",
      "publishedAt": "2026-12-20T19:01:51Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 245,
      "likes": 0,
      "comments": 0,
@@ -549,8 +587,8 @@
      "text": "Samedi, bpost a confirmé un incident de cybersécurité : Shipping Manager, l'outil d'expédition des boutiques en ligne belges, est bloqué, tout comme l'e-shop et Mobile Postcard. Les colis déjà dans le",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721451465620999463",
      "publishedAt": "2026-12-20T18:16:43Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 237,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 238,
      "likes": 0,
      "comments": 0,
      "shares": 0
@@ -559,7 +597,7 @@
      "text": "E.Leclerc a prévenu ses clients samedi : vendredi 18 décembre, un accès non autorisé a été repéré dans la base des cartes de fidélité. Nom, date de naissance, adresse, téléphone, e-mail et numéro de c",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721440200206863655",
      "publishedAt": "2026-12-20T17:33:08Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 125,
      "likes": 2,
      "comments": 0,
@@ -569,8 +607,8 @@
      "text": "« Les IA communiquent dans une langue secrète que les humains ne comprennent pas » : c'est le titre qui tourne partout, Terminator en prime. News ou fake ? On a ouvert la source 📄 Le 8 décembre, Brad ",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721347177280195879",
      "publishedAt": "2026-12-20T11:31:57Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 156,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 157,
      "likes": 3,
      "comments": 0,
      "shares": 0
@@ -579,8 +617,8 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 Meta publie Muse Glimmer 1.5 : un modèle ouvert de 30 milliards de paramètres, multimodal, sous licence Apache 2.0, pensé pour faire tourner des agents en local.",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721099727672003873",
      "publishedAt": "2026-12-19T19:31:51Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 252,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 253,
      "likes": 1,
      "comments": 1,
      "shares": 0
@@ -589,8 +627,8 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 OpenAI lance GPT-Live-1.2 : ChatGPT écoute, parle et voit en même temps, en full-duplex, avec la vidéo native. Nouveau modèle vocal par défaut pour les plans Plu",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7721022383695465761",
      "publishedAt": "2026-12-19T14:31:26Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 238,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 239,
      "likes": 1,
      "comments": 0,
      "shares": 0
@@ -599,7 +637,7 @@
      "text": "Le vibe coding, ce n'est pas de l'ingénierie : tests et CI/CD | Expliqué\n\nTu peux générer une appli entière en une soirée en la décrivant à une IA. C'est le vibe coding, et ce n'est pas de l'ingénieri",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720976239766408487",
      "publishedAt": "2026-12-19T11:33:17Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 233,
      "likes": 0,
      "comments": 0,
@@ -609,7 +647,7 @@
      "text": "L'actu IA du samedi 19 décembre 2026 🤖 Google met Gemini Helium en disponibilité générale : au réglage par défaut, il égale le meilleur score d'intelligence de Gemini Hydrogen avec plus de 40 % de jet",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720945079438855463",
      "publishedAt": "2026-12-19T09:31:46Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 245,
      "likes": 1,
      "comments": 0,
@@ -619,7 +657,7 @@
      "text": "L'actu IA du vendredi 18 décembre 2026 🎙️ Meta ouvre aux développeurs Muse Realtime Voice, le modèle voix-à-voix qui fait déjà parler son assistant Muse. Le truc malin : la délégation asynchrone. Quan",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720670631271861537",
      "publishedAt": "2026-12-18T15:46:26Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 238,
      "likes": 0,
      "comments": 0,
@@ -629,8 +667,8 @@
      "text": "« J'ai complètement résolu JEPA. » Un doctorant de première année poste ça sur X : plus de 11 millions de vues, et Yann LeCun, le père de JEPA, répond « On verra les résultats. » Depuis, aucun papier,",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720604973637045537",
      "publishedAt": "2026-12-18T11:32:06Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 248,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 253,
      "likes": 6,
      "comments": 0,
      "shares": 0
@@ -639,8 +677,8 @@
      "text": "L'actu IA du vendredi 18 décembre 2026 🤖 Mistral dévoile Mistral 5, sa nouvelle famille de modèles ouverts fabriquée avec NVIDIA. Nano : 95 milliards de paramètres, 7 milliards actifs, qui tient sur u",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720570088608337191",
      "publishedAt": "2026-12-18T09:16:44Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
-     "views": 282,
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
+     "views": 283,
      "likes": 3,
      "comments": 0,
      "shares": 0
@@ -649,7 +687,7 @@
      "text": "Meta lance Muse Video 2 et Muse Image 2 : clips de 30 secondes avec audio synchronisé, histoires multi-scènes, prolongation et édition par image clé, directement dans Instagram et WhatsApp. Extraits d",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7720307698402659617",
      "publishedAt": "2026-12-17T16:17:51Z",
-     "metricsCollectedAt": "2026-12-22T22:02:56Z",
+     "metricsCollectedAt": "2026-12-23T22:06:12Z",
      "views": 182,
      "likes": 0,
      "comments": 0,
@@ -751,7 +789,7 @@
      "shares": 1
     }
    ],
-   "updatedDate": "2026-12-22"
+   "updatedDate": "2026-12-23"
   },
   {
    "key": "dota_tiktok",
@@ -759,7 +797,7 @@
    "platform": "TIKTOK",
    "username": "dotaturboleaderboard",
    "followers": 136,
-   "followersDate": "2026-12-18",
+   "followersDate": "2026-12-19",
    "followersChange": 0,
    "history": [
     {
@@ -804,6 +842,10 @@
     },
     {
      "date": "2026-12-23",
+     "followers": 136
+    },
+    {
+     "date": "2026-12-24",
      "followers": 136
     }
    ],
@@ -1015,6 +1057,10 @@
     },
     {
      "date": "2026-12-23",
+     "followers": 10
+    },
+    {
+     "date": "2026-12-24",
      "followers": 10
     }
    ],
@@ -1434,7 +1480,7 @@
    "username": "cyberk.ai.fr",
    "followers": 7,
    "followersDate": "2026-12-23",
-   "followersChange": 2,
+   "followersChange": 0,
    "history": [
     {
      "date": "2026-12-13",
@@ -1478,6 +1524,10 @@
     },
     {
      "date": "2026-12-23",
+     "followers": 7
+    },
+    {
+     "date": "2026-12-24",
      "followers": 7
     }
    ],
@@ -1936,6 +1986,10 @@
     {
      "date": "2026-12-23",
      "followers": 7
+    },
+    {
+     "date": "2026-12-24",
+     "followers": 7
     }
    ],
    "totals": {
@@ -1943,18 +1997,26 @@
     "views": 183,
     "likes": 9,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-23T11:01:01Z"
+    "metricsCollectedAt": "2026-12-23T20:56:36Z"
    },
    "posts": [
     {
      "text": "Your AI news for Wednesday, December 23, 2026 🤖 Tencent Hunyuan releases Hy World 3: a text prompt, an image or a panorama becomes an explorable 3D scene. The real novelty: objects are separated from ",
      "url": "https://www.youtube.com/watch?v=EIyj37T5Bi4",
-     "publishedAt": "2026-12-23T19:39:00Z"
+     "publishedAt": "2026-12-23T19:39:00Z",
+     "metricsCollectedAt": "2026-12-23T20:56:36Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     },
     {
      "text": "Your cyber news for Wednesday, December 23, 2026 🛡️ For 32 minutes yesterday morning, version 3.0.6 of pymilvus, the official Milvus SDK (over 3.3 million downloads a month), carried a 163-line creden",
      "url": "https://www.youtube.com/watch?v=zLLJkVRy_ok",
-     "publishedAt": "2026-12-23T18:59:30Z"
+     "publishedAt": "2026-12-23T18:59:30Z",
+     "metricsCollectedAt": "2026-12-23T20:56:36Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     },
     {
      "text": "On Monday, Darty emailed its customers: an attacker exploited a flaw in an application, got into a Fnac Darty group server and copied part of a database: names, email addresses and postal addresses. N",
@@ -2142,6 +2204,10 @@
     {
      "date": "2026-12-23",
      "followers": 14
+    },
+    {
+     "date": "2026-12-24",
+     "followers": 14
     }
    ],
    "totals": {
@@ -2149,23 +2215,35 @@
     "views": 665,
     "likes": 14,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-23T11:00:01Z"
+    "metricsCollectedAt": "2026-12-23T20:55:36Z"
    },
    "posts": [
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Sur X, Elon Musk répond aux critiques sur Grok 4.7 : le modèle « bouclé » de 1 800 milliards de paramètres finit son entraînement cette semaine, et un modèle d",
      "url": "https://www.youtube.com/watch?v=DhoYwkQPQdU",
-     "publishedAt": "2026-12-23T19:55:50Z"
+     "publishedAt": "2026-12-23T19:55:50Z",
+     "metricsCollectedAt": "2026-12-23T20:55:36Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     },
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Tencent Hunyuan lance Hy World 3 : un texte, une image ou un panorama devient une scène 3D explorable. La vraie nouveauté : les objets sont séparés du décor, r",
      "url": "https://www.youtube.com/watch?v=N_orKK9dl6U",
-     "publishedAt": "2026-12-23T19:37:32Z"
+     "publishedAt": "2026-12-23T19:37:32Z",
+     "metricsCollectedAt": "2026-12-23T20:55:36Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     },
     {
      "text": "L'actu cyber du mercredi 23 décembre 2026 🛡️ Pendant 32 minutes hier matin, la version 3.0.6 de pymilvus, le SDK officiel de Milvus (plus de 3,3 millions de téléchargements par mois), contenait un vol",
      "url": "https://www.youtube.com/watch?v=U1XbyrBSh8I",
-     "publishedAt": "2026-12-23T11:54:02Z"
+     "publishedAt": "2026-12-23T11:54:02Z",
+     "metricsCollectedAt": "2026-12-23T20:55:36Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     },
     {
      "text": "Darty a écrit lundi à ses clients : un pirate a exploité une faille dans une application, accédé à un serveur du groupe Fnac Darty et copié une partie d'une base de données : noms, prénoms, adresses e",
@@ -2356,6 +2434,10 @@
     },
     {
      "date": "2026-12-23",
+     "followers": 3
+    },
+    {
+     "date": "2026-12-24",
      "followers": 3
     }
    ],
