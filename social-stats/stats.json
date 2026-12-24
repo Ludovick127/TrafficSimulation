@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-24",
- "collectedAt": "2026-12-24T06:04:17+01:00",
+ "collectedAt": "2026-12-24T12:04:01+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -8,7 +8,7 @@
    "platform": "TIKTOK",
    "username": "cyberk.ai.en",
    "followers": 3,
-   "followersDate": "2026-12-18",
+   "followersDate": "2026-12-20",
    "followersChange": 0,
    "history": [
     {
@@ -411,9 +411,9 @@
    "brand": "CyberK",
    "platform": "TIKTOK",
    "username": "cyberk.ai.fr",
-   "followers": 5,
-   "followersDate": "2026-12-18",
-   "followersChange": 0,
+   "followers": 7,
+   "followersDate": "2026-12-20",
+   "followersChange": 2,
    "history": [
     {
      "date": "2026-12-18",
@@ -441,11 +441,11 @@
     },
     {
      "date": "2026-12-24",
-     "followers": 5
+     "followers": 7
     }
    ],
    "totals": {
-    "postsCount": 34,
+    "postsCount": 35,
     "views": 6537,
     "likes": 46,
     "comments": 3,
@@ -453,6 +453,11 @@
     "metricsCollectedAt": "2026-12-23T22:06:12Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber du jeudi 24 décembre 2026 🛡️ Si ton iPhone n'est pas en iOS 27.3.1, mets-le à jour aujourd'hui. Apple a corrigé lundi CVE-2026-145459, une faille de MobileBackup (le composant des sauvega",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722795326020586785",
+     "publishedAt": "2026-12-24T09:11:00Z"
+    },
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Sur X, Elon Musk répond aux critiques sur Grok 4.7 : le modèle « bouclé » de 1 800 milliards de paramètres finit son entraînement cette semaine, et un modèle d",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7722466130773789985",
@@ -1532,7 +1537,7 @@
     }
    ],
    "totals": {
-    "postsCount": 36,
+    "postsCount": 37,
     "views": 849,
     "likes": 15,
     "comments": 0,
@@ -1541,6 +1546,11 @@
     "metricsCollectedAt": "2026-12-23T18:00:49Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber du jeudi 24 décembre 2026 🛡️ Si ton iPhone n'est pas en iOS 27.3.1, mets-le à jour aujourd'hui. Apple a corrigé lundi CVE-2026-145459, une faille de MobileBackup (le composant des sauvega",
+     "url": "https://www.instagram.com/reel/DhU2TIvu2_1/",
+     "publishedAt": "2026-12-24T09:10:50Z"
+    },
     {
      "text": "L'actu IA du mercredi 23 décembre 2026 🤖 Sur X, Elon Musk répond aux critiques sur Grok 4.7 : le modèle « bouclé » de 1 800 milliards de paramètres finit son entraînement cette semaine, et un modèle d",
      "url": "https://www.instagram.com/reel/DhSkIgziH6N/",
