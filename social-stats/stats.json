@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24",
- "collectedAt": "2026-12-24T20:57:46+01:00",
+ "generatedAt": "2026-12-25",
+ "collectedAt": "2026-12-25T00:05:43+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -37,6 +37,10 @@
     },
     {
      "date": "2026-12-24",
+     "followers": 3
+    },
+    {
+     "date": "2026-12-25",
      "followers": 3
     }
    ],
@@ -413,7 +417,7 @@
    "username": "cyberk.ai.fr",
    "followers": 7,
    "followersDate": "2026-12-20",
-   "followersChange": 2,
+   "followersChange": 0,
    "history": [
     {
      "date": "2026-12-18",
@@ -441,6 +445,10 @@
     },
     {
      "date": "2026-12-24",
+     "followers": 7
+    },
+    {
+     "date": "2026-12-25",
      "followers": 7
     }
    ],
@@ -852,6 +860,10 @@
     {
      "date": "2026-12-24",
      "followers": 136
+    },
+    {
+     "date": "2026-12-25",
+     "followers": 136
     }
    ],
    "totals": {
@@ -1076,6 +1088,10 @@
     },
     {
      "date": "2026-12-24",
+     "followers": 10
+    },
+    {
+     "date": "2026-12-25",
      "followers": 10
     }
    ],
@@ -1544,6 +1560,10 @@
     {
      "date": "2026-12-24",
      "followers": 7
+    },
+    {
+     "date": "2026-12-25",
+     "followers": 7
     }
    ],
    "totals": {
@@ -2010,6 +2030,10 @@
     {
      "date": "2026-12-24",
      "followers": 7
+    },
+    {
+     "date": "2026-12-25",
+     "followers": 7
     }
    ],
    "totals": {
@@ -2227,6 +2251,10 @@
     },
     {
      "date": "2026-12-24",
+     "followers": 14
+    },
+    {
+     "date": "2026-12-25",
      "followers": 14
     }
    ],
@@ -2458,6 +2486,10 @@
     },
     {
      "date": "2026-12-24",
+     "followers": 3
+    },
+    {
+     "date": "2026-12-25",
      "followers": 3
     }
    ],
