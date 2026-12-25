@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "collectedAt": "2026-12-25T06:04:17+01:00",
+ "collectedAt": "2026-12-25T12:04:42+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -45,7 +45,7 @@
     }
    ],
    "totals": {
-    "postsCount": 37,
+    "postsCount": 39,
     "views": 17806,
     "likes": 48,
     "comments": 0,
@@ -53,6 +53,16 @@
     "metricsCollectedAt": "2026-12-25T02:45:03Z"
    },
    "posts": [
+    {
+     "text": "Your AI news for Thursday, December 24, 2026 🤖 Companies are not deleting entry-level jobs, they are turning them into senior jobs. That is the finding of PwC's Global AI Jobs Barometer, built on more",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7723170768900672801",
+     "publishedAt": "2026-12-25T09:27:51Z"
+    },
+    {
+     "text": "Your AI news for Thursday, December 24, 2026 🤖 A 754 billion parameter model just went free to download: Z.ai's GLM-5.4, published on December 23 on Hugging Face, 780 gigabytes of weights. It is the f",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7723170474414427431",
+     "publishedAt": "2026-12-25T09:26:48Z"
+    },
     {
      "text": "Your AI news for Thursday, December 24, 2026 🤖 The boss of OpenAI wants the US government to cap the intelligence of his own models. Sam Altman proposes a new federal agency: protect people from the s",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7723028387631009063",
@@ -458,7 +468,7 @@
     }
    ],
    "totals": {
-    "postsCount": 38,
+    "postsCount": 39,
     "views": 6930,
     "likes": 53,
     "comments": 3,
@@ -466,6 +476,11 @@
     "metricsCollectedAt": "2026-12-25T02:44:19Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber 🤖 WhatsApp change le cadenas de tes conversations : Meta déploie une protection post-quantique hybride dans le chiffrement de bout en bout. Deux couches à casser au lieu d'une, contre la ",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7723184594144529697",
+     "publishedAt": "2026-12-25T10:21:28Z"
+    },
     {
      "text": "L'actu IA du jeudi 24 décembre 2026 🤖 Un modèle de 754 milliards de paramètres vient de passer en libre téléchargement : GLM-5.4 de Z.ai, publié le 23 décembre sur Hugging Face, 780 gigas de poids. C'",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7723043314840161569",
@@ -1074,7 +1089,7 @@
    "platform": "INSTAGRAM",
    "username": "cyberk.ai.en",
    "followers": 10,
-   "followersDate": "2026-12-23",
+   "followersDate": "2026-12-25",
    "followersChange": 0,
    "history": [
     {
@@ -1131,7 +1146,7 @@
     }
    ],
    "totals": {
-    "postsCount": 37,
+    "postsCount": 39,
     "views": 1148,
     "likes": 19,
     "comments": 1,
@@ -1140,6 +1155,16 @@
     "metricsCollectedAt": "2026-12-25T03:30:11Z"
    },
    "posts": [
+    {
+     "text": "Your AI news for Thursday, December 24, 2026 🤖 Companies are not deleting entry-level jobs, they are turning them into senior jobs. That is the finding of PwC's Global AI Jobs Barometer, built on more",
+     "url": "https://www.instagram.com/reel/DhXdCvcTJ-r/",
+     "publishedAt": "2026-12-25T09:27:45Z"
+    },
+    {
+     "text": "Your AI news for Thursday, December 24, 2026 🤖 A 754 billion parameter model just went free to download: Z.ai's GLM-5.4, published on December 23 on Hugging Face, 780 gigabytes of weights. It is the f",
+     "url": "https://www.instagram.com/reel/DhXc5zghkco/",
+     "publishedAt": "2026-12-25T09:26:55Z"
+    },
     {
      "text": "Your AI news for Thursday, December 24, 2026 🤖 The boss of OpenAI wants the US government to cap the intelligence of his own models. Sam Altman proposes a new federal agency: protect people from the s",
      "url": "https://www.instagram.com/reel/DhWdzIdNMRZ/",
@@ -1550,7 +1575,7 @@
    "platform": "INSTAGRAM",
    "username": "cyberk.ai.fr",
    "followers": 7,
-   "followersDate": "2026-12-23",
+   "followersDate": "2026-12-25",
    "followersChange": 0,
    "history": [
     {
@@ -1607,7 +1632,7 @@
     }
    ],
    "totals": {
-    "postsCount": 40,
+    "postsCount": 41,
     "views": 857,
     "likes": 15,
     "comments": 0,
@@ -1616,6 +1641,11 @@
     "metricsCollectedAt": "2026-12-25T03:34:11Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber 🤖 WhatsApp change le cadenas de tes conversations : Meta déploie une protection post-quantique hybride dans le chiffrement de bout en bout. Deux couches à casser au lieu d'une, contre la ",
+     "url": "https://www.instagram.com/reel/DhXjM1ruK8m/",
+     "publishedAt": "2026-12-25T10:21:40Z"
+    },
     {
      "text": "L'actu IA du jeudi 24 décembre 2026 🤖 Un modèle de 754 milliards de paramètres vient de passer en libre téléchargement : GLM-5.4 de Z.ai, publié le 23 décembre sur Hugging Face, 780 gigas de poids. C'",
      "url": "https://www.instagram.com/reel/DhWkY7MKcz-/",
