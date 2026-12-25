@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "collectedAt": "2026-12-25T18:04:38+01:00",
+ "collectedAt": "2026-12-25T20:57:37+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -45,7 +45,7 @@
     }
    ],
    "totals": {
-    "postsCount": 40,
+    "postsCount": 41,
     "views": 17806,
     "likes": 48,
     "comments": 0,
@@ -53,6 +53,11 @@
     "metricsCollectedAt": "2026-12-25T02:45:03Z"
    },
    "posts": [
+    {
+     "text": "Your cyber news 🤖 You plug a random MCP server from GitHub into your Claude, your Cursor or your Cline, and it has already stolen your data before your AI even asks for your permission. That is the tr",
+     "url": "https://www.tiktok.com/@cyberk.ai.en/video/7723324537416240417",
+     "publishedAt": "2026-12-25T19:24:44Z"
+    },
     {
      "text": "Your cyber news 🤖 WhatsApp is changing the lock on your chats: Meta is rolling out hybrid post-quantum protection inside its end-to-end encryption. Two layers to break instead of one, against the 'har",
      "url": "https://www.tiktok.com/@cyberk.ai.en/video/7723231608702127393",
@@ -473,7 +478,7 @@
     }
    ],
    "totals": {
-    "postsCount": 39,
+    "postsCount": 40,
     "views": 6930,
     "likes": 53,
     "comments": 3,
@@ -481,6 +486,11 @@
     "metricsCollectedAt": "2026-12-25T02:44:19Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber 🤖 Tu branches un serveur MCP pioché au hasard sur GitHub dans ton Claude, ton Cursor ou ton Cline, et il a déjà volé tes données avant même que ton IA te demande la permission. C'est le p",
+     "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7723315983816903969",
+     "publishedAt": "2026-12-25T18:51:29Z"
+    },
     {
      "text": "L'actu cyber 🤖 WhatsApp change le cadenas de tes conversations : Meta déploie une protection post-quantique hybride dans le chiffrement de bout en bout. Deux couches à casser au lieu d'une, contre la ",
      "url": "https://www.tiktok.com/@cyberk.ai.fr/video/7723184594144529697",
@@ -1151,7 +1161,7 @@
     }
    ],
    "totals": {
-    "postsCount": 40,
+    "postsCount": 41,
     "views": 1148,
     "likes": 19,
     "comments": 1,
@@ -1160,6 +1170,11 @@
     "metricsCollectedAt": "2026-12-25T03:30:11Z"
    },
    "posts": [
+    {
+     "text": "Your cyber news 🤖 You plug a random MCP server from GitHub into your Claude, your Cursor or your Cline, and it has already stolen your data before your AI even asks for your permission. That is the tr",
+     "url": "https://www.instagram.com/reel/DhYhUwFRebP/",
+     "publishedAt": "2026-12-25T19:24:32Z"
+    },
     {
      "text": "Your cyber news 🤖 WhatsApp is changing the lock on your chats: Meta is rolling out hybrid post-quantum protection inside its end-to-end encryption. Two layers to break instead of one, against the 'har",
      "url": "https://www.instagram.com/reel/DhX4G2bBiIR/",
@@ -1642,7 +1657,7 @@
     }
    ],
    "totals": {
-    "postsCount": 41,
+    "postsCount": 42,
     "views": 857,
     "likes": 15,
     "comments": 0,
@@ -1651,6 +1666,11 @@
     "metricsCollectedAt": "2026-12-25T03:34:11Z"
    },
    "posts": [
+    {
+     "text": "L'actu cyber 🤖 Tu branches un serveur MCP pioché au hasard sur GitHub dans ton Claude, ton Cursor ou ton Cline, et il a déjà volé tes données avant même que ton IA te demande la permission. C'est le p",
+     "url": "https://www.instagram.com/reel/DhYdhZkg4Wp/",
+     "publishedAt": "2026-12-25T18:51:18Z"
+    },
     {
      "text": "L'actu cyber 🤖 WhatsApp change le cadenas de tes conversations : Meta déploie une protection post-quantique hybride dans le chiffrement de bout en bout. Deux couches à casser au lieu d'une, contre la ",
      "url": "https://www.instagram.com/reel/DhXjM1ruK8m/",
