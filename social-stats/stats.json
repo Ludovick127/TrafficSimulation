@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-26",
- "collectedAt": "2026-12-26T00:04:16+01:00",
+ "collectedAt": "2026-12-26T06:04:45+01:00",
  "accounts": [
   {
    "key": "cyberk_tiktok_en",
@@ -2194,13 +2194,36 @@
     }
    ],
    "totals": {
-    "postsCount": 18,
+    "postsCount": 21,
     "views": 200,
     "likes": 9,
     "comments": 0,
-    "metricsCollectedAt": "2026-12-25T11:07:11Z"
+    "metricsCollectedAt": "2026-12-25T23:50:31Z"
    },
    "posts": [
+    {
+     "text": "Your cyber news 🤖 WhatsApp is changing the lock on your chats: Meta is rolling out hybrid post-quantum protection inside its end-to-end encryption. Two layers to break instead of one, against the 'har",
+     "url": "https://www.youtube.com/watch?v=006jelbGhms",
+     "publishedAt": "2026-12-26T01:15:28Z"
+    },
+    {
+     "text": "Your AI news for Tuesday, December 22, 2026 🤖 A question that makes developers scream: could Rattle, Anthropic's language that proves code mathematically, replace TDD? A proof covers every input, but ",
+     "url": "https://www.youtube.com/watch?v=LHiYwX-4zsI",
+     "publishedAt": "2026-12-25T23:50:27Z",
+     "metricsCollectedAt": "2026-12-25T23:50:31Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "text": "Your AI news for Thursday, December 24, 2026 🤖 Companies are not deleting entry-level jobs, they are turning them into senior jobs. That is the finding of PwC's Global AI Jobs Barometer, built on more",
+     "url": "https://www.youtube.com/watch?v=RH5bdpcTjSM",
+     "publishedAt": "2026-12-25T23:45:29Z",
+     "metricsCollectedAt": "2026-12-25T23:45:31Z",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "text": "Your AI news for Thursday, December 24, 2026 🤖 The boss of OpenAI wants the US government to cap the intelligence of his own models. Sam Altman proposes a new federal agency: protect people from the s",
      "url": "https://www.youtube.com/watch?v=OYqDowx3TnI",
@@ -2360,7 +2383,7 @@
      "comments": 0
     }
    ],
-   "updatedDate": "2026-12-25"
+   "updatedDate": "2026-12-26"
   },
   {
    "key": "cyberk_youtube_fr",
@@ -2429,13 +2452,23 @@
     }
    ],
    "totals": {
-    "postsCount": 21,
+    "postsCount": 23,
     "views": 719,
     "likes": 14,
     "comments": 0,
     "metricsCollectedAt": "2026-12-25T11:06:11Z"
    },
    "posts": [
+    {
+     "text": "L'actu IA du mardi 22 décembre 2026 🤖 Question qui fait hurler les devs : Rattle, le langage d'Anthropic qui prouve le code mathématiquement, pourrait-il remplacer le TDD ? Une preuve couvre toutes le",
+     "url": "https://www.youtube.com/watch?v=gIpuNh_8Wzs",
+     "publishedAt": "2026-12-26T01:20:42Z"
+    },
+    {
+     "text": "L'actu cyber 🤖 WhatsApp change le cadenas de tes conversations : Meta déploie une protection post-quantique hybride dans le chiffrement de bout en bout. Deux couches à casser au lieu d'une, contre la ",
+     "url": "https://www.youtube.com/watch?v=U4D3vKJEh_s",
+     "publishedAt": "2026-12-26T00:05:32Z"
+    },
     {
      "text": "L'actu IA du jeudi 24 décembre 2026 🤖 Un modèle de 754 milliards de paramètres vient de passer en libre téléchargement : GLM-5.4 de Z.ai, publié le 23 décembre sur Hugging Face, 780 gigas de poids. C'",
      "url": "https://www.youtube.com/watch?v=mTAnDFgPh60",
